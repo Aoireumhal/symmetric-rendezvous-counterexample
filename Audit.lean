@@ -1,4 +1,5 @@
 import CellAllSizes
+import ClassicalFiniteBridge
 
 #print axioms Rendezvous.value
 #print axioms Rendezvous.asymptoticOptimality
@@ -13,3 +14,10 @@ import CellAllSizes
 #print axioms RendezvousCells.all_sizes_limsup
 #print axioms RendezvousCells.all_sizes_below_aw
 #print axioms RendezvousCells.five_million_sites
+
+#print axioms RendezvousClassicalFinite.prefix_physical
+#print axioms RendezvousClassicalFinite.first_gate
+#print axioms RendezvousClassicalFinite.cost_conditional_ratio
+#print axioms RendezvousClassicalFinite.cost_eq_geometric_sum
+#print axioms RendezvousClassicalFinite.finite_cost_tendsto
+#print axioms RendezvousClassicalFinite.classical_probability_limit

@@ -4,7 +4,7 @@ Lean 4.36.0 built `CellAllSizes` and its 68-module source closure from a copy of
 
 Version 1.1 builds `ClassicalFiniteBridge` against that same source closure and the pinned mathlib. It adds six checked statements to the axiom audit. The bridge derives the exact conditional finite-round law and the fixed-probability coefficient independently of the nine-slot counterexample. Its verification script replayed all 69 local modules. A separate fresh-kernel replay of `ClassicalFiniteBridge` also passed, including its imports.
 
-Version 1.2 adds `ClassicalOptimize` and retains those 69 modules. The new module builds and passes a separate module replay. The expanded audit covers its four statements on conditional endpoint survival, the renewal sum, the uniform error bound, and the convergence of the per-size optimized cost.
+Version 1.2 adds `ClassicalOptimize` and retains those 69 modules. The updated verification script built and individually replayed all 70 local modules. A separate fresh-kernel replay of `ClassicalOptimize` also passed, including its imports. The expanded audit covers its four statements on conditional endpoint survival, the renewal sum, the uniform error bound, and the convergence of the per-size optimized cost.
 
 The kernel reported the following 23 transitive axiom dependencies.
 

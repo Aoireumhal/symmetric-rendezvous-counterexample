@@ -46,6 +46,6 @@ for source in ./*.lean; do
   module=${source#./}
   module=${module%.lean}
   if [[ $module != Audit ]]; then
-    lake env leanchecker "$module"
+    lake env leanchecker --verbose "$module"
   fi
 done

@@ -1,6 +1,6 @@
 # Anderson–Weber 渐近最优性的九槽反例
 
-[中文证明 PDF](paper/proof-v1.1.zh-CN.pdf)
+[中文证明 PDF](paper/proof-v1.2.zh-CN.pdf)
 
 [English](README.md) · [中文完整证明](paper/proof.zh-CN.md) · [Full proof in English](paper/proof.en.md)
 

@@ -1,5 +1,6 @@
 import CellAllSizes
 import ClassicalFiniteBridge
+import ClassicalOptimize
 
 #print axioms Rendezvous.value
 #print axioms Rendezvous.asymptoticOptimality
@@ -21,3 +22,8 @@ import ClassicalFiniteBridge
 #print axioms RendezvousClassicalFinite.cost_eq_geometric_sum
 #print axioms RendezvousClassicalFinite.finite_cost_tendsto
 #print axioms RendezvousClassicalFinite.classical_probability_limit
+
+#print axioms RendezvousClassicalOptimize.conditional_end_valid
+#print axioms RendezvousClassicalOptimize.initial_cost_geometric
+#print axioms RendezvousClassicalOptimize.optimized_error
+#print axioms RendezvousClassicalOptimize.optimized_cost_tendsto

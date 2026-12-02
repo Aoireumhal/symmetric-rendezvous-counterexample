@@ -20,4 +20,6 @@ With [elan](https://github.com/leanprover/elan), Git, and Bash installed, run:
 
 The pinned toolchain is Lean 4.36.0. The manifest pins mathlib and its dependencies. Use `./verify.sh` if the dependencies are already cached, or to build them from source. The script builds the theorem's import closure, audits the axioms of the main statements, and independently checks each local Lean module with `leanchecker`.
 
+Run `python3 -I -B check_protocol.py` for a short independent numerical check. It reconstructs the limiting coefficients from all 121 ordered pairs of the eleven words, bounds the exponentials with rational arithmetic and tests the single-site groups by exact enumeration. The uniform estimate for growing groups is proved in Lean. [Standalone protocol checker](check_protocol.py)
+
 The proof development and exposition used AI assistance. The verification records describe machine checks. This repository is a public research manuscript.

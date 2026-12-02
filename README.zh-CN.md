@@ -1,5 +1,7 @@
 # Anderson–Weber 渐近最优性的九槽反例
 
+**AI 参与说明。** 证明推导、Lean 形式化、核验脚本和中英文稿件主要由 OpenAI 的 Codex 完成。项目发起人确定研究方向并提出后续研究要求。
+
 [中文证明 PDF](paper/proof-v1.2.zh-CN.pdf)
 
 [English](README.md) · [中文完整证明](paper/proof.zh-CN.md) · [Full proof in English](paper/proof.en.md)
@@ -24,4 +26,17 @@
 
 运行 `python3 -I -B check_protocol.py` 可独立复算数值。程序从十一条路线的 121 个有序配对重建极限系数，以有理数界定指数函数，并对每组仅有一个地点的模型逐项枚举。组规模增长时所需的一致估计由 Lean 证明。[独立复算程序](check_protocol.py)
 
-本项目使用 AI 辅助推导和写作。复验记录列出机器检查的范围，本仓库发布研究稿。
+## 发布与验证记录
+
+CI 构建适用于所有规模的九槽上界及经典有限规模与渐近系数的比较，并审计 23 项声明。本地可运行 `./verify.sh --ci` 复现。 [查看自动验证记录](https://github.com/Aoireumhal/symmetric-rendezvous-counterexample/actions/workflows/lean.yml)
+
+本项目以 GitHub 研究稿发布。仓库未列出本稿的 arXiv 编号或独立同行评审报告。以下提交可用于追溯公开版本。首次公开前的逐步推导仅在有同期记录时才能还原。
+
+- [独立重算九槽策略的数值证书](https://github.com/Aoireumhal/symmetric-rendezvous-counterexample/commit/4070456ae1eda48691d93758cde2cbb54078dc33)
+- [将有限规模的经典轮次与 Anderson–Weber 系数接上](https://github.com/Aoireumhal/symmetric-rendezvous-counterexample/commit/6102d142e925e505642245c7e6fdb5825eee8ba1)
+- [证明经典策略逐规模优化后的收敛性](https://github.com/Aoireumhal/symmetric-rendezvous-counterexample/commit/3c6fcf8cbe45ed2c6ef0d4fc961b40e58541c6d7)
+- [记录全部 70 个模块的内核重放](https://github.com/Aoireumhal/symmetric-rendezvous-counterexample/commit/d6e02ad343f9253cb849fcac9cf53507076f3e20)
+
+[完整提交历史](https://github.com/Aoireumhal/symmetric-rendezvous-counterexample/commits/main/) · [代码与稿件许可](LICENSE)
+
+项目原创代码依 Apache-2.0 许可，原创论文、图和说明依 CC BY 4.0 许可。

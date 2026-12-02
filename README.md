@@ -1,5 +1,7 @@
 # A nine-slot counterexample to Anderson–Weber asymptotic optimality
 
+**AI contribution.** OpenAI’s Codex did most of the proof development, Lean formalization, verification scripting, and drafting in English and Chinese. The project initiator directed the research and requested follow-up investigations.
+
 [Chinese proof (PDF)](paper/proof-v1.2.zh-CN.pdf)
 
 [简体中文](README.zh-CN.md) · [Full proof in English](paper/proof.en.md) · [中文完整证明](paper/proof.zh-CN.md)
@@ -24,4 +26,17 @@ The pinned toolchain is Lean 4.36.0. The manifest pins mathlib and its dependenc
 
 Run `python3 -I -B check_protocol.py` for a short independent numerical check. It reconstructs the limiting coefficients from all 121 ordered pairs of the eleven words, bounds the exponentials with rational arithmetic and tests the single-site groups by exact enumeration. The uniform estimate for growing groups is proved in Lean. [Standalone protocol checker](check_protocol.py)
 
-The proof development and exposition used AI assistance. The verification records describe machine checks. This repository is a public research manuscript.
+## Publication and verification history
+
+CI builds the nine-slot bound for all sizes and the classical finite-to-asymptotic comparison, then audits 23 declarations. Run `./verify.sh --ci` to reproduce the hosted job. [GitHub Actions runs](https://github.com/Aoireumhal/symmetric-rendezvous-counterexample/actions/workflows/lean.yml)
+
+The manuscript is public on GitHub. This repository lists no arXiv identifier or independent peer-review report for this manuscript. The commits below document public revisions. The first public snapshot sets the limit of what Git history can establish about earlier work.
+
+- [Recompute the nine-slot numerical certificate independently](https://github.com/Aoireumhal/symmetric-rendezvous-counterexample/commit/4070456ae1eda48691d93758cde2cbb54078dc33)
+- [Connect the finite classical round to the Anderson–Weber coefficient](https://github.com/Aoireumhal/symmetric-rendezvous-counterexample/commit/6102d142e925e505642245c7e6fdb5825eee8ba1)
+- [Prove convergence after optimizing the classical strategy separately at each size](https://github.com/Aoireumhal/symmetric-rendezvous-counterexample/commit/3c6fcf8cbe45ed2c6ef0d4fc961b40e58541c6d7)
+- [Record all 70 module replays](https://github.com/Aoireumhal/symmetric-rendezvous-counterexample/commit/d6e02ad343f9253cb849fcac9cf53507076f3e20)
+
+[Full commit history](https://github.com/Aoireumhal/symmetric-rendezvous-counterexample/commits/main/) · [License terms](LICENSE)
+
+Project-authored software is available under Apache-2.0. Original manuscripts, figures, and documentation are available under CC BY 4.0.

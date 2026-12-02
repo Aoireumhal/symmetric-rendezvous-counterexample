@@ -1,0 +1,26 @@
+Licensing for symmetric-rendezvous-counterexample
+
+Software — Apache License, Version 2.0 (SPDX: Apache-2.0)
+
+Project-authored Lean source, verification software, build configuration,
+GitHub Actions workflows, and code examples in the documentation are
+licensed under the Apache License, Version 2.0.
+Full terms: LICENSES/Apache-2.0.txt
+https://www.apache.org/licenses/LICENSE-2.0
+
+Manuscripts and documentation — Creative Commons Attribution 4.0
+International (SPDX: CC-BY-4.0)
+
+Both manuscripts, the original figures, README prose,
+research notes, and project-authored text in verification reports are
+licensed under CC BY 4.0. When sharing or adapting these materials,
+credit the project and its contributors, link to the license, and
+indicate any changes.
+Full terms: LICENSES/CC-BY-4.0.txt
+https://creativecommons.org/licenses/by/4.0/
+
+Project: A nine-slot counterexample to Anderson–Weber asymptotic optimality
+https://github.com/Aoireumhal/symmetric-rendezvous-counterexample
+
+Third-party publications, dependencies, and other material credited to
+third parties remain subject to their respective terms.

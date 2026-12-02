@@ -9,7 +9,8 @@ In symmetric rendezvous on a complete graph with $`N`$ locations, both players u
 - [`all_sizes_below_aw` and `all_sizes_limsup`](CellAllSizes.lean) compare the full sequence of game values with the classical coefficient and the nine-slot bound, respectively.
 - [`anderson_weber_asymptotic_refuted`](CellRefutation.lean) states the negation directly.
 - [`value`, `awConstant` and `asymptoticOptimality`](Target.lean) specify the fixed-label game and the classical limiting formula.
-- [`finite_cost_tendsto` and `classical_probability_limit`](ClassicalFiniteBridge.lean) connect exact finite classical rounds to `awRatio` for every fixed waiting probability and to `awConstant` at its minimizing probability. The proof gives the history-dependent renewal argument and the extra step for reoptimizing at each size. [Scope of the classical comparison](paper/proof.en.md#the-classical-comparison)
+- [`finite_cost_tendsto` and `classical_probability_limit`](ClassicalFiniteBridge.lean) connect exact finite classical rounds to `awRatio` for every fixed waiting probability and to `awConstant` at its minimizing probability. The proof gives the history-dependent renewal argument. [Scope of the classical comparison](paper/proof.en.md#the-classical-comparison)
+- [`optimized_error` and `optimized_cost_tendsto`](ClassicalOptimize.lean) allow the waiting probability to be optimized separately at every size. For $`N\ge 50`$ the normalized optimized cost differs from $`c_{\mathrm{AW}}`$ by at most $`129/N`$.
 
 ## Verification
 

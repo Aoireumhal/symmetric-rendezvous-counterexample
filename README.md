@@ -1,0 +1,23 @@
+# A nine-slot counterexample to Anderson–Weber asymptotic optimality
+
+[Chinese proof (PDF)](paper/proof.zh-CN.pdf)
+
+[简体中文](README.zh-CN.md) · [Full proof in English](paper/proof.en.md) · [中文完整证明](paper/proof.zh-CN.md)
+
+In symmetric rendezvous on a complete graph with $N$ locations, both players use the same strategy with independent private randomness. A nine-slot strategy gives an all-sizes asymptotic upper bound of approximately $0.828738491583$ on the optimal expected meeting time divided by $N$. The optimized Anderson–Weber coefficient is approximately $0.82888497$. Lean checks the strict separation using exact inequalities.
+
+- [`all_sizes_below_aw` and `all_sizes_limsup`](CellAllSizes.lean) compare the full sequence of game values with the classical coefficient and the nine-slot bound, respectively.
+- [`anderson_weber_asymptotic_refuted`](CellRefutation.lean) states the negation directly.
+- [`value`, `awConstant` and `asymptoticOptimality`](Target.lean) specify the fixed-label game and the classical limiting formula. The proof explains how that formula comes from the original strategy.
+
+## Verification
+
+With [elan](https://github.com/leanprover/elan), Git, and Bash installed, run:
+
+```sh
+./verify.sh --cache
+```
+
+The pinned toolchain is Lean 4.36.0. The manifest pins mathlib and its dependencies. Use `./verify.sh` if the dependencies are already cached, or to build them from source. The script builds the theorem's import closure, audits the axioms of the main statements, and independently checks each local Lean module with `leanchecker`.
+
+The proof development and exposition used AI assistance. The verification records describe machine checks. This repository is a public research manuscript.

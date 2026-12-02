@@ -1,6 +1,6 @@
 # A nine-slot counterexample to Anderson–Weber asymptotic optimality
 
-[Chinese proof (PDF)](paper/proof.zh-CN.pdf)
+[Chinese proof (PDF)](paper/proof-v1.1.zh-CN.pdf)
 
 [简体中文](README.zh-CN.md) · [Full proof in English](paper/proof.en.md) · [中文完整证明](paper/proof.zh-CN.md)
 

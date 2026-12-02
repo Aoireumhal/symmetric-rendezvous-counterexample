@@ -8,7 +8,8 @@
 
 - [`all_sizes_below_aw` 与 `all_sizes_limsup`](CellAllSizes.lean) 分别将全序列的上极限与经典系数、九槽策略界比较。
 - [`anderson_weber_asymptotic_refuted`](CellRefutation.lean) 直接陈述渐近最优性的否定。
-- [`value`、`awConstant` 与 `asymptoticOptimality`](Target.lean) 定义固定编号模型与经典极限公式。正文从原策略推导该公式。
+- [`value`、`awConstant` 与 `asymptoticOptimality`](Target.lean) 定义固定编号模型与经典极限公式。
+- [`finite_cost_tendsto` 与 `classical_probability_limit`](ClassicalFiniteBridge.lean) 从精确有限轮出发，证明任意固定守候概率对应 `awRatio`，其解析最优概率对应 `awConstant`。原策略逐轮更新守候点的历史续期论证，以及按每个规模重新优化的步骤，见正文推导。[经典比较的范围](paper/proof.zh-CN.md#经典策略的系数)
 
 ## 复验
 

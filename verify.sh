@@ -15,11 +15,15 @@ elif [[ $# -gt 0 ]]; then
 fi
 
 lake env lean --version
-lake build CellAllSizes
+lake build
 
-audit=$(lake env lean Audit.lean)
+audit=$(lake env lean Audit.lean) || {
+  printf '%s\n' "$audit" >&2
+  exit 1
+}
 printf '%s\n' "$audit"
-printf '%s\n' "$audit" | awk '
+expected=$(awk '/^#print[[:space:]]+axioms[[:space:]]/ { count++ } END { print count+0 }' Audit.lean)
+printf '%s\n' "$audit" | awk -v expected="$expected" '
   /does not depend on any axioms/ { count++; next }
   /depends on axioms: \[/ {
     count++
@@ -35,7 +39,7 @@ printf '%s\n' "$audit" | awk '
     next
   }
   { bad = 1 }
-  END { if (bad || count != 13) exit 1 }
+  END { if (bad || expected == 0 || count != expected) exit 1 }
 '
 
 for source in ./*.lean; do

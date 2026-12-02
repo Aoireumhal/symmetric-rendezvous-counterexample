@@ -1,6 +1,6 @@
 name = "rendezvousStudy"
 version = "0.1.0"
-defaultTargets = ["CellAllSizes"]
+defaultTargets = ["CellAllSizes", "ClassicalFiniteBridge"]
 
 [[require]]
 name = "mathlib"
@@ -9,4 +9,4 @@ rev = "v4.36.0"
 
 [[lean_lib]]
 name = "Rendezvous"
-roots = ["BestReply", "Bins", "CampaignEmbed", "CampaignRenewal", "CellAllSizes", "CellArithmetic", "CellCombine", "CellProfile", "CellRefutation", "CellTransfer", "CellWitness", "Chain", "ChainPSD", "ClassicalPair", "CompleteLower", "CorrelatedUpper", "Coupling", "Deterministic", "EpochAnchor", "EpochEmbed", "EpochEnergy", "EpochFixedMarks", "EpochOptimum", "EpochPhysical", "EpochReference", "EpochRenewal", "EpochUncross", "ExchangeError", "Exposure", "GridBridge", "GroupedTourBoard", "GroupedTourClock", "GroupedTourCollision", "GroupedTourMeanBound", "GroupedTourPairs", "GroupedTourPrefix", "GroupedTourRoute", "GroupedTourStars", "HeavyBoard", "NonhomeTour", "PaddingCampaign", "Paths", "PhysicalBins", "PhysicalLimit", "PhysicalMean", "PhysicalTree", "PhysicalWord", "PureBoardScale", "Rendezvous", "ReplyBellman", "ReplyOrder", "ReplyPath", "ReplyRound", "ReplyTree", "ReplyWord", "ResidualBoard", "ResponseTarget", "Scale", "ShortModel", "ShortPhysical", "Sparse", "Stars", "StayUpper", "Submod", "TailBound", "Target", "Uncross", "WordClock"]
+roots = ["BestReply", "Bins", "CampaignEmbed", "CampaignRenewal", "CellAllSizes", "CellArithmetic", "CellCombine", "CellProfile", "CellRefutation", "CellTransfer", "CellWitness", "Chain", "ChainPSD", "ClassicalFiniteBridge", "ClassicalPair", "CompleteLower", "CorrelatedUpper", "Coupling", "Deterministic", "EpochAnchor", "EpochEmbed", "EpochEnergy", "EpochFixedMarks", "EpochOptimum", "EpochPhysical", "EpochReference", "EpochRenewal", "EpochUncross", "ExchangeError", "Exposure", "GridBridge", "GroupedTourBoard", "GroupedTourClock", "GroupedTourCollision", "GroupedTourMeanBound", "GroupedTourPairs", "GroupedTourPrefix", "GroupedTourRoute", "GroupedTourStars", "HeavyBoard", "NonhomeTour", "PaddingCampaign", "Paths", "PhysicalBins", "PhysicalLimit", "PhysicalMean", "PhysicalTree", "PhysicalWord", "PureBoardScale", "Rendezvous", "ReplyBellman", "ReplyOrder", "ReplyPath", "ReplyRound", "ReplyTree", "ReplyWord", "ResidualBoard", "ResponseTarget", "Scale", "ShortModel", "ShortPhysical", "Sparse", "Stars", "StayUpper", "Submod", "TailBound", "Target", "Uncross", "WordClock"]

@@ -1,0 +1,33 @@
+新版比较与经典基准核验
+c = 0.828884973795411, eta = 0.243311922754387
+p_infinity = 0.247489421794037, first correction = 0.227121501193126
+Second coefficient of C_N = -0.020266516145403
+All N >= 2: C_N > c; best global coefficient of 1/N attained at N=3
+N >= 4: C_N is strictly decreasing and strictly discretely convex
+12 slots, normalized gap 0, N >= 208,262
+12 slots, normalized gap 1/10000, N >= 501,885
+12 slots, normalized gap 3/20000, N >= 1,701,053
+15 slots, normalized gap 0, N >= 210,725
+15 slots, normalized gap 1/10000, N >= 420,671
+15 slots, normalized gap 3/20000, N >= 838,262
+15 slots, normalized gap 1/5000, N >= 114,720,943
+18 slots, normalized gap 0, N >= 229,848
+18 slots, normalized gap 1/10000, N >= 441,808
+18 slots, normalized gap 3/20000, N >= 819,826
+18 slots, normalized gap 1/5000, N >= 5,678,513
+
+上一版门槛与路线误差系数（--legacy）
+12 slots, normalized gap 0, N >= 244,893
+12 slots, normalized gap 1/10000, N >= 590,524
+12 slots, normalized gap 3/20000, N >= 2,006,479
+  error coefficients: A 29.835221208, B 7.020117415
+15 slots, normalized gap 0, N >= 241,973
+15 slots, normalized gap 1/10000, N >= 483,230
+15 slots, normalized gap 3/20000, N >= 963,627
+15 slots, normalized gap 1/5000, N >= 164,711,558
+  error coefficients: A 37.163016582, B 6.326079220
+18 slots, normalized gap 0, N >= 259,893
+18 slots, normalized gap 1/10000, N >= 499,723
+18 slots, normalized gap 3/20000, N >= 927,836
+18 slots, normalized gap 1/5000, N >= 6,475,173
+  error coefficients: A 43.588935651, B 5.483349876

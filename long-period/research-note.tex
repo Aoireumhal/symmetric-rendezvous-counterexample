@@ -1,0 +1,181 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.95in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,microtype,xcolor,hyperref}
+\definecolor{teal}{HTML}{006A64}
+\hypersetup{colorlinks=true,linkcolor=teal,urlcolor=teal,pdftitle={Long-period symmetric rendezvous on complete graphs}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{2em}
+\newcommand{\EE}{\mathbb E}
+\begin{document}
+{\color{teal}\LARGE\bfseries Long-period symmetric rendezvous\par}
+{\large Finite-board comparisons and asymptotic corrections\par}
+\smallskip
+December 2026 \hfill Research note
+
+Let $V_N$ be the optimal expected meeting time for two players running the
+same randomized strategy on $N$ locations. They use independent randomness
+and have private labels. A uniformly random permutation relates their labels.
+The first simultaneous visit is counted as time~1. Write $C_N$ for the
+normalized cost of the classical Anderson--Weber strategy optimized at this
+same~$N$. Write $R_N^{(T)}$ for the normalized cost of a specified $T$-slot
+strategy. Then $V_N/N\le R_N^{(T)}$.
+
+\section*{Classical benchmark at every size}
+
+Set $u=1/N$, $g=1-u$, $D=\sum_{j=0}^{N}(-1)^j/j!$, and
+$E=(-1)^N/N!$. For the first $h$ prescribed fixed-point tests of a uniform
+permutation, the miss probability is
+\[
+ U_h=\sum_{j=0}^{h}\frac{(-1)^j\binom{h}{j}}{(N)_j}.
+\]
+The normalized double-tour area before conditioning on distinct homes is
+$a_N=N^{-1}\sum_{h=1}^{N-1}U_h=1-(1+2u)D+uE$. For waiting probability $p$
+and $q=1-p$, conditioning on whether the initial homes coincide and
+renewing over rounds gives
+\[
+ u+\frac{g(p^2g^2+pqg+q^2a_N)}{g(1-p^2)-q^2D}.
+\]
+In the variable $y=gp/q$, the fractional term is
+$g(y^2+y+a_N)/(2y+g-D)$. Put
+\[
+ S_N=\sqrt{(1-D)(3-D)-6Du+u^2+4uE},\qquad s_N=(D+u+S_N)/2.
+\]
+The difference of the numerator and $s_N$ times the denominator of the
+ratio without $g$ is $(y-s_N+1/2)^2$. Consequently
+\[
+ C_N=u+g s_N,\qquad p_N=\frac{s_N-1/2}{s_N-1/2+g}\qquad(N\ge2).
+\]
+The finite waiting/touring renewal calculation is classical. This
+parametrization uses the time convention above.
+\href{https://www.cambridge.org/core/journals/journal-of-applied-probability/article/abs/rendezvous-problem-on-discrete-locations/A8E442834F0F4E2F9B0F3523C273C799}{Anderson and Weber, 1990.}
+
+Let $d=e^{-1}$, $\sigma=\sqrt{(1-d)(3-d)}$, and $c=(d+\sigma)/2$.
+Replacing $D$ by $d$ and $E$ by zero changes $C_N$ by at most
+$3/(N+1)!$ for $N\ge6$. Taylor expansion of the resulting smooth function
+of $u$ gives
+\[
+ \left|C_N-c-\frac{\eta}{N}\right|\le N^{-2},\qquad
+ \eta=1-c+\frac{1-3d/\sigma}{2}=0.24331192275438\ldots .
+\]
+The smooth function has second derivative of absolute value at most 1 on
+$[0,1/6]$. Its Taylor remainder and the factorial error give the displayed
+bound. This yields the sharp uniform bound
+$C_N\ge c+3(8/9-c)/N$ after an exact check of $2\le N\le15$.
+Equality occurs at $N=3$.
+
+\newpage
+\section*{Long-period strategies and finite comparisons}
+
+Take $N=3L+1+r$ with $0\le r\le2$, partition the board into one home,
+three groups of $L$ locations and $r$ unused locations. A route is a word
+over $\{0,1,2,3\}$. In each slot, 0 waits at home for $L$ visits. A
+positive letter tours the corresponding group using a fresh uniform
+permutation. The players independently choose routes and group orders.
+Both re-randomize their location labels at the start of each new period.
+
+For a fixed ordered route pair and slot orders, let $B_h$ be the set of
+distinct ordered pairs of visited locations during the first $h$ visits.
+A permutation $\pi$ misses the prefix exactly when
+$\pi(a)\ne b$ for every $(a,b)\in B_h$. With $H=TL$, define
+\[
+ M_h=\EE_{\text{routes, orders}}\!
+   \left[\frac{\#\{\pi\in S_N:\pi(a)\ne b\text{ for }(a,b)\in B_h\}}{N!}\right].
+\]
+Thus $R_N^{(T)}$ has the exact finite expression
+\[
+ R_N^{(T)}=\frac{\sum_{h=0}^{H-1}M_h}{N(1-M_H)}\qquad(M_H<1).
+\]
+One can evaluate the miss count by inclusion--exclusion over the matchings
+of the bipartite graph with edges $B_h$. Each $k$-edge matching contributes
+$(-1)^k/(N)_k$ to the probability. Refreshing the labels justifies
+renewal conditional on every failed period.
+
+For the limiting survival profile, let $u_*,v_*$ count uncovered groups in
+the two directions before a slot, $D_*$ count earlier double-tour slots,
+and $f,g_*$ indicate first visits to groups while the other player waits.
+Let $b$ be the double-tour indicator and $x\in[0,1]$ the slot fraction.
+The profile is
+\[
+ \frac{(u_*-fx)(v_*-g_*x)}{9}\exp\!\left(-\frac{D_*+bx}{3}\right).
+\]
+For $z=e^{-1/3}$ its single-slot contribution to the normalized renewal
+numerator is $6u_*v_*(z^{D_*}-z^{D_*+1})/54$ on double tours. Otherwise
+it is $(2u_*v_*-fv_*-g_*u_*)z^{D_*}/54$. The terminal contribution is
+$u_*v_*z^{D_*}/9$ with the counts at period end. Averaging these expressions
+over the route pairs gives an area $A_0$ and terminal miss probability
+$B_0$, with limiting cost $A_0/(1-B_0)$.
+
+\begin{center}
+\begin{tabular}{r r r r}
+\toprule
+Slots & Routes & Enclosure of limiting cost & Strict improvement for all $N\ge$\\
+\midrule
+12 & 24  & $(0.82871404774,\,0.82871404775)$ & 208,262\\
+15 & 53  & $(0.82868460575,\,0.82868460577)$ & 210,725\\
+18 & 123 & $(0.82867653714,\,0.82867653716)$ & 229,848\\
+\bottomrule
+\end{tabular}
+\end{center}
+The last column compares with $C_N$ at the same $N$. The thresholds
+certify the onset of the stated bound. They may exceed the earliest
+sizes at which the actual strategies win.
+
+\newpage
+\section*{First-order finite-size expansion}
+
+Fix a route distribution and the padding $r\in\{0,1,2\}$. For each
+ordered route pair denote its uniform prefix expansion on a slot by
+$f(x)+g^{(r)}(x)/L+O(L^{-2})$, where $f$ is the profile above.
+The first-order term accounts for the two exposed home locations,
+repeated edges, and the covariance of the group-to-group counts of a
+uniform matching. The term is affine in $r$. For example, if $U,V$
+are the two one-tour gate factors averaged over the three group labels,
+and $X=D_*+bx$, the padding adjustment is
+\[
+ g^{(r)}-g^{(0)}
+ =r e^{-X/3}\left[\left(\frac X9-\frac23\right)UV
+                     +\frac{U+V}{3}\right].
+\]
+The factorial moment expansion for a sparse prefix board and the bounded
+moments of the group-to-group counts control the remainder uniformly
+over each fixed-length word.
+
+Let $F_0$ and $F_1$ be the sums of the slot integrals of $f$ and $g^{(r)}$,
+averaged over the ordered route pairs. Let $B_1$ be the corresponding
+averaged first-order terminal coefficient. The leading slot profiles
+match at the slot boundaries, so the left-endpoint quadrature
+correction to their total area telescopes to $(1-B_0)/2$. Expanding
+$L/N$ and the renewal quotient now gives
+\begin{align*}
+ A_0&=F_0/3, &
+ A_1&=\frac{F_1+(1-B_0)/2}{3}-\frac{(1+r)F_0}{9},\\
+ R_N^{(T)}&=r_0+\frac{r_1^{(r)}}L+O(L^{-2}), &
+ r_0&=\frac{A_0}{1-B_0},\
+ r_1^{(r)}&=\frac{A_1+r_0 B_1}{1-B_0}.
+\end{align*}
+For the 18-slot strategy the additive corrections to the expected visit
+count $N r_0$ are approximately $1.0359577668$, $1.5502174878$, and
+$2.0644772089$ in the three padding classes. These are $3r_1^{(r)}$.
+
+\section*{Reproducibility and proof scope}
+
+The route words and rational probabilities are in the three TSV files
+\texttt{routes-12.tsv}, \texttt{routes-15.tsv}, and \texttt{routes-18.tsv}.
+The distributed arithmetic checker independently regenerates the two
+integer coefficient tables for each menu and verifies the continuous
+bounds. The finite comparisons use the prefix upper bound together
+with $C_N\ge c+\eta/N-N^{-2}$ and rational inequalities.
+
+The Lean development covers physical prefixes and the renewal upper
+bound at every fixed slot count. It proves convergence of the corrected
+integral upper bound and transfers every strict continuous upper target
+to all sufficiently large boards. Lean also proves the single-slot
+integrals, reduces the sums to listed routes, and verifies that the
+explicit 18-slot polynomials evaluated at the actual $e^{-1/3}$ give a
+ratio below $0.82867653716$. Aggregating the 123 route words into those
+two polynomials is checked by the separate exact arithmetic program.
+The first-order finite-size expansion and the optimized classical
+benchmark bounds are documented in the companion proofs.
+
+\end{document}

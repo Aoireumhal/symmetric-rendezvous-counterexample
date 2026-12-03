@@ -1,0 +1,42 @@
+T 1 padding 0 normalized limit [1.2338848047, 1.2338848048] 1/L coefficient [-0.3884381668, -0.3884381667] additive time correction [-1.1653145004, -1.1653145003]
+L=  4 finite value=1.150055579586 scaled second-order residual=0.212485064904
+L=  8 finite value=1.188857220766 scaled second-order residual=0.225739960872
+L= 16 finite value=1.210517316951 scaled second-order residual=0.232933798446
+L= 32 finite value=1.221977250909 scaled second-order residual=0.236686228968
+L= 64 finite value=1.227873711112 scaled second-order residual=0.238603235628
+L=128 finite value=1.230864753873 scaled second-order residual=0.239572187973
+L=256 finite value=1.232371131150 scaled second-order residual=0.240059308582
+T 3 padding 0 normalized limit [1.1656466889, 1.1656466890] 1/L coefficient [-0.1944728693, -0.1944728692] additive time correction [-0.5834186078, -0.5834186077]
+L=  4 finite value=1.125980942908 scaled second-order residual=0.143239539944
+L=  8 finite value=1.143613146143 scaled second-order residual=0.145636212668
+L= 16 finite value=1.154068951181 scaled second-order residual=0.147665032358
+L= 32 finite value=1.159714766680 scaled second-order residual=0.148843383656
+L= 64 finite value=1.162644542256 scaled second-order residual=0.149470661092
+T 1 padding 1 normalized limit [1.2338848047, 1.2338848048] 1/L coefficient [-0.3531189814, -0.3531189813] additive time correction [-1.0593569440, -1.0593569439]
+L=  4 finite value=1.155848071405 scaled second-order residual=0.163888192138
+L=  8 finite value=1.192477193287 scaled second-order residual=0.174864718497
+L= 16 finite value=1.212521688992 scaled second-order residual=0.180946073382
+L= 32 finite value=1.223029675220 scaled second-order residual=0.184154789238
+L= 64 finite value=1.228412682944 scaled second-order residual=0.185803989139
+L=128 finite value=1.231137454296 scaled second-order residual=0.186640179729
+L=256 finite value=1.232508288032 scaled second-order residual=0.187061221961
+T 3 padding 1 normalized limit [1.1656466889, 1.1656466890] 1/L coefficient [-0.1809417573, -0.1809417572] additive time correction [-0.5428252719, -0.5428252718]
+L=  4 finite value=1.128893477133 scaled second-order residual=0.135715639621
+L=  8 finite value=1.145173122002 scaled second-order residual=0.137225771809
+L= 16 finite value=1.154879622714 scaled second-order residual=0.138699153048
+L= 32 finite value=1.160128572459 scaled second-order residual=0.139584917748
+L= 64 finite value=1.162853669079 scaled second-order residual=0.140062960656
+T 1 padding 2 normalized limit [1.2338848047, 1.2338848048] 1/L coefficient [-0.3177997959, -0.3177997958] additive time correction [-0.9533993876, -0.9533993875]
+L=  4 finite value=1.160862451369 scaled second-order residual=0.102841529676
+L=  8 finite value=1.195820344608 scaled second-order residual=0.106272919240
+L= 16 finite value=1.214443920412 scaled second-order residual=0.107930349373
+L= 32 finite value=1.224059743374 scaled second-order residual=0.108730642944
+L= 64 finite value=1.228945823872 scaled second-order residual=0.109121359060
+L=128 finite value=1.231408665818 scaled second-order residual=0.109314020845
+L=256 finite value=1.232645068731 scaled second-order residual=0.109409631914
+T 3 padding 2 normalized limit [1.1656466889, 1.1656466890] 1/L coefficient [-0.1674106454, -0.1674106453] additive time correction [-0.5022319360, -0.5022319359]
+L=  4 finite value=1.131750770608 scaled second-order residual=0.127307887293
+L=  8 finite value=1.146666562014 scaled second-order residual=0.124557036715
+L= 16 finite value=1.155663943859 scaled second-order residual=0.122987574501
+L= 32 finite value=1.160534317606 scaled second-order residual=0.122072364792
+L= 64 finite value=1.163060577925 scaled second-order residual=0.121570428306

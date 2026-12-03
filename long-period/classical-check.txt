@@ -1,0 +1,16 @@
+c = 0.828884973795411, eta = 0.243311922754387
+p_infinity = 0.247489421794037, first correction = 0.227121501193126
+Second coefficient of C_N = -0.020266516145403
+All N >= 2: C_N > c; best global coefficient of 1/N attained at N=3
+N >= 4: C_N is strictly decreasing and strictly discretely convex
+12 slots, normalized gap 0, N >= 208,262
+12 slots, normalized gap 1/10000, N >= 501,885
+12 slots, normalized gap 3/20000, N >= 1,701,053
+15 slots, normalized gap 0, N >= 210,725
+15 slots, normalized gap 1/10000, N >= 420,671
+15 slots, normalized gap 3/20000, N >= 838,262
+15 slots, normalized gap 1/5000, N >= 114,720,943
+18 slots, normalized gap 0, N >= 229,848
+18 slots, normalized gap 1/10000, N >= 441,808
+18 slots, normalized gap 3/20000, N >= 819,826
+18 slots, normalized gap 1/5000, N >= 5,678,513

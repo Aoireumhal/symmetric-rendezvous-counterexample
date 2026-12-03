@@ -1,0 +1,4 @@
+padding 0: second coefficient in (240548204571/10^12, 240548204572/10^12)
+padding 1: second coefficient in (187484247959/10^12, 187484247960/10^12)
+padding 2: second coefficient in (109504744922/10^12, 109504744923/10^12)
+padding 3: second coefficient in (6609695461/10^12, 6609695462/10^12)

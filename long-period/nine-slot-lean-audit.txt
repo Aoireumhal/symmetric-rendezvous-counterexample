@@ -1,0 +1,4 @@
+'RendezvousFiniteGain.finite_same_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RendezvousFiniteGain.six_million' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RendezvousFiniteGain.twenty_million' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FiniteGain

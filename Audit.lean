@@ -1,3 +1,5 @@
+import LongSupport
+import FiniteGain
 import CellAllSizes
 import ClassicalFiniteBridge
 import ClassicalOptimize
@@ -27,3 +29,31 @@ import ClassicalOptimize
 #print axioms RendezvousClassicalOptimize.initial_cost_geometric
 #print axioms RendezvousClassicalOptimize.optimized_error
 #print axioms RendezvousClassicalOptimize.optimized_cost_tendsto
+#print axioms RendezvousLong.tour_covers_group
+#print axioms RendezvousLong.all_board_sizes
+#print axioms RendezvousLong.campaignMiss_board
+#print axioms RendezvousLong.doubleEdges_bounded
+#print axioms RendezvousLong.image_shortfall_le_collisions
+#print axioms RendezvousLong.mean_collisions_le
+#print axioms RendezvousLong.rowStars_count
+#print axioms RendezvousLong.colStars_count
+#print axioms RendezvousLong.truePair_profile_upper
+#print axioms RendezvousLong.padded_mixture_upper
+#print axioms RendezvousLong.padded_value_of_mixture
+#print axioms RendezvousLong.profile_lattice
+#print axioms RendezvousLong.profile_antitone
+#print axioms RendezvousLong.left_grid_le_integral
+#print axioms RendezvousLong.padded_value_of_continuous_area
+#print axioms RendezvousLong.integralBound_limit
+#print axioms RendezvousLong.eventually_value_le_integral_target_all_sizes
+#print axioms RendezvousLong.eighteenExp_enclosure
+#print axioms RendezvousLong.eighteen_polynomial_strict
+#print axioms RendezvousLong.continuousProfile_slot_formula
+#print axioms RendezvousLong.continuousProfile_endpoint_formula
+#print axioms RendezvousLong.eventually_eighteen_of_coefficients
+#print axioms RendezvousLong.listedWeights_distribution
+#print axioms RendezvousLong.listedArea
+#print axioms RendezvousLong.listedEnd
+#print axioms RendezvousFiniteGain.finite_same_size
+#print axioms RendezvousFiniteGain.six_million
+#print axioms RendezvousFiniteGain.twenty_million

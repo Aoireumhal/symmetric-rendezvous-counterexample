@@ -1,5 +1,13 @@
 # Verification record
 
+## Long-period extension
+
+The long-period release builds the nine-slot and classical results together with `FiniteGain` and `LongSupport`. The [declaration audit](Audit.lean) contains 51 names. The CI command also reconstructs all three long-route menus with rational arithmetic. For 18 slots it compares the 19 integer coefficients and denominators of each polynomial against the checked [Lean definitions](LongEighteenNumeric.lean). The [Python checker](long-period/verify_routes.py) performs the enumeration of the 123 routes, and the [listed-route theorems](LongSupport.lean) justify the finite sums used in that computation.
+
+The same-size thresholds, fixed-menu optimum and finite-size expansions have analytical proofs with separate numerical certificates. Run `bash long-period/verify.sh` to replay them. [English research note](long-period/research-note.pdf) · [Chinese strategy proof](long-period/long-period.zh-CN.md)
+
+## Earlier releases
+
 Lean 4.36.0 built `CellAllSizes` and its 68-module source closure from a copy of the release sources with an empty project build directory. The existing dependency checkout was reused. The dependency commits matched every entry in `lake-manifest.json`. Both Markdown strategy tables matched the source data, and the local Markdown links resolved.
 
 Version 1.1 builds `ClassicalFiniteBridge` against that same source closure and the pinned mathlib. It adds six checked statements to the axiom audit. The bridge derives the exact conditional finite-round law and the fixed-probability coefficient independently of the nine-slot counterexample. Its verification script replayed all 69 local modules. A separate fresh-kernel replay of `ClassicalFiniteBridge` also passed, including its imports.

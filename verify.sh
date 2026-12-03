@@ -15,32 +15,35 @@ elif [[ $# -gt 0 ]]; then
 fi
 
 lake env lean --version
-lake build CellAllSizes ClassicalFiniteBridge ClassicalOptimize
+lake build CellAllSizes ClassicalFiniteBridge ClassicalOptimize FiniteGain LongSupport
 
 audit=$(lake env lean Audit.lean) || {
   printf '%s\n' "$audit" >&2
   exit 1
 }
 printf '%s\n' "$audit"
-expected=$(awk '/^#print[[:space:]]+axioms[[:space:]]/ { count++ } END { print count+0 }' Audit.lean)
-printf '%s\n' "$audit" | awk -v expected="$expected" '
-  /does not depend on any axioms/ { count++; next }
-  /depends on axioms: \[/ {
-    count++
-    line = $0
-    sub(/^.*depends on axioms: \[/, "", line)
-    sub(/\]$/, "", line)
-    n = split(line, axioms, ", ")
-    for (i = 1; i <= n; i++)
-      if (axioms[i] != "propext" && axioms[i] != "Classical.choice" && axioms[i] != "Quot.sound") {
-        print "Unexpected axiom: " axioms[i] > "/dev/stderr"
-        bad = 1
-      }
-    next
-  }
-  { bad = 1 }
-  END { if (bad || expected == 0 || count != expected) exit 1 }
+# A long declaration name can cause Lean to wrap its axiom list across lines.
+printf '%s\n' "$audit" | python3 -c '
+import re
+import sys
+from pathlib import Path
+
+expected = re.findall(r"^#print axioms (\S+)$", Path("Audit.lean").read_text(), re.M)
+output = sys.stdin.read()
+pattern = re.compile(r"\x27([^\x27]+)\x27 (?:does not depend on any axioms|depends on axioms:\s*\[([^\]]*)\])")
+found = []
+for match in pattern.finditer(output):
+    found.append(match[1])
+    dependencies = {name.strip() for name in (match[2] or "").split(",") if name.strip()}
+    unexpected = dependencies - {"propext", "Classical.choice", "Quot.sound"}
+    if unexpected:
+        sys.exit(f"{match[1]} has unexpected axioms: {sorted(unexpected)}")
+if not expected or sorted(found) != sorted(expected) or pattern.sub("", output).strip():
+    sys.exit("Lean audit output differs from the declarations in Audit.lean")
+print(f"PASS: {len(found)} declarations audited")
 '
+
+python3 -B long-period/verify_routes.py
 
 if [[ ${1:-} == --ci ]]; then
   exit 0
